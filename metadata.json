@@ -1,0 +1,8 @@
+{
+  "name": "Planejamento Mensal",
+  "description": "Gerador de planejamento mensal escolar alinhado à BNCC (1º ao 5º ano) com exportação editável em Word (.docx).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

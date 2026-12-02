@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Plano Mensal</string>
+
+    <!-- Cabeçalho e Identificação -->
+    <string name="hero_subtitle">Organizador pedagógico alinhado à BNCC com exportação editável para Word</string>
+    <string name="step_dados">Dados Gerais</string>
+    <string name="step_componentes">Componentes</string>
+    <string name="step_diversificadas">Diversificadas</string>
+    <string name="step_recursos_avaliacao">Recursos e Avaliação</string>
+    <string name="step_exportar">Revisar e Word</string>
+
+    <string name="section_turma_label">Turma (Ano Escolar)</string>
+    <string name="section_mes_label">Mês do Planejamento</string>
+    <string name="section_bimestre_label">Bimestre(s) de Referência</string>
+    <string name="section_bimestre_helper">Selecione um ou mais bimestres para exibir as habilidades correspondentes.</string>
+    <string name="section_escola_label">Unidade Escolar</string>
+    <string name="section_escola_hint">Ex.: EMEF Prof.ª Maria Clara</string>
+    <string name="section_professor_label">Professor(a) / Agentes Educacionais</string>
+    <string name="section_professor_hint">Nome completo do(a) docente</string>
+    <string name="section_observacoes_label">Observações Gerais</string>
+    <string name="section_observacoes_hint">Projetos, datas comemorativas, combinados da turma…</string>
+    <string name="year_badge_prefix">Ano corrente:</string>
+
+    <!-- Componentes Curriculares -->
+    <string name="search_habilidades_hint">Buscar código (EF...) ou palavra-chave</string>
+    <string name="select_all_visible">Selecionar visíveis</string>
+    <string name="clear_selection">Limpar seleção</string>
+    <string name="lp_generos_title">Gêneros Textuais do Mês (Ordem Alfabética)</string>
+    <string name="lp_generos_subtitle">Escolha os gêneros trabalhados em Língua Portuguesa neste mês</string>
+    <string name="lp_outro_genero_hint">Outro gênero textual…</string>
+    <string name="lp_producao_texto_title">Produção de Texto</string>
+    <string name="lp_producao_texto_subtitle">Habilidades específicas de produção escrita do período selecionado</string>
+    <string name="lp_demais_habilidades_title">Demais Habilidades de Língua Portuguesa</string>
+    <string name="empty_habilidades_msg">Nenhuma habilidade encontrada para os filtros atuais.</string>
+    <string name="btn_add">Adicionar</string>
+
+    <!-- Partes Diversificadas -->
+    <string name="diversificadas_intro">Cada eixo apresenta habilidades do bimestre e ano selecionados que dialogam com a respectiva parte diversificada.</string>
+
+    <!-- Recursos e Avaliação -->
+    <string name="tab_recursos">Recursos</string>
+    <string name="tab_avaliacao">Avaliação</string>
+    <string name="target_component_label">Aplicar ao componente:</string>
+    <string name="apply_to_all_components">Aplicar a todos os componentes</string>
+    <string name="custom_recurso_hint">Acrescentar outro recurso…</string>
+    <string name="custom_avaliacao_hint">Acrescentar outra avaliação…</string>
+    <string name="avaliacao_filter_label">Filtro dinâmico de avaliação</string>
+
+    <!-- Revisão, Inclusão e Exportação -->
+    <string name="export_summary_title">Resumo do Planejamento Mensal</string>
+    <string name="export_preview_subtitle">Revise as colunas, ajuste as sugestões de inclusão e gere o arquivo Word (.docx) editável.</string>
+    <string name="inclusao_section_title">Adaptação / Flexibilização Curricular (Inclusão)</string>
+    <string name="inclusao_regenerate_btn">Atualizar sugestões</string>
+    <string name="btn_save_docx">Salvar Word (.docx)</string>
+    <string name="btn_share_docx">Compartilhar (.docx)</string>
+    <string name="docx_saved_success">Planejamento salvo em Word (.docx) com sucesso!</string>
+    <string name="docx_save_error">Não foi possível salvar o documento Word.</string>
+    <string name="docx_no_skills_warning">Selecione pelo menos uma habilidade antes de exportar.</string>
+
+    <!-- Navegação -->
+    <string name="btn_previous">Anterior</string>
+    <string name="btn_next">Próximo</string>
+
+    <!-- Descrições de Acessibilidade -->
+    <string name="cd_hero_banner">Ilustração de caderno de planejamento escolar com lápis e régua</string>
+    <string name="cd_selected_check">Selecionado</string>
+    <string name="cd_remove_item">Remover item</string>
+    <string name="cd_export_word">Exportar planejamento em Word</string>
+    <string name="cd_share_word">Compartilhar documento Word</string>
+    <string name="cd_filter_icon">Filtrar itens</string>
+</resources>
